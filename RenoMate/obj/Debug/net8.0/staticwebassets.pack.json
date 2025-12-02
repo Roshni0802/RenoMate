@@ -1,0 +1,593 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\RenoMate.bundle.scp.css",
+      "PackagePath": "staticwebassets\\RenoMate.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\about-bg.jpg",
+      "PackagePath": "staticwebassets\\images\\about-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\about\\about.jpg",
+      "PackagePath": "staticwebassets\\images\\about\\about.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\contact-bg.jpg",
+      "PackagePath": "staticwebassets\\images\\contact-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\favicon.png",
+      "PackagePath": "staticwebassets\\images\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\footer-logo.png",
+      "PackagePath": "staticwebassets\\images\\footer-logo.png"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img1.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img10.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img11.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img12.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img13.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img13.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img14.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img14.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img15.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img15.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img16.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img16.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img17.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img17.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img18.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img18.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img19.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img19.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img2.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img20.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img20.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img21.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img21.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img22.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img22.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img23.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img23.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img24.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img24.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img25.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img25.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img26.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img26.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img27.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img27.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img28.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img28.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img29.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img29.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img3.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img30.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img30.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img31.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img31.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img32.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img32.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img33.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img33.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img4.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img5.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img6.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img7.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img8.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\gallery\\img9.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery\\img9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\homeblock-bg.jpg",
+      "PackagePath": "staticwebassets\\images\\homeblock-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\images-grid\\p1.jpg",
+      "PackagePath": "staticwebassets\\images\\images-grid\\p1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\images-grid\\p2.jpg",
+      "PackagePath": "staticwebassets\\images\\images-grid\\p2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\images-grid\\p3.jpg",
+      "PackagePath": "staticwebassets\\images\\images-grid\\p3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\images-grid\\p4.jpg",
+      "PackagePath": "staticwebassets\\images\\images-grid\\p4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\images-grid\\p5.jpg",
+      "PackagePath": "staticwebassets\\images\\images-grid\\p5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\images-grid\\p6.jpg",
+      "PackagePath": "staticwebassets\\images\\images-grid\\p6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\logo.png",
+      "PackagePath": "staticwebassets\\images\\logo.png"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\process-bg.jpg",
+      "PackagePath": "staticwebassets\\images\\process-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\process\\Process01.png",
+      "PackagePath": "staticwebassets\\images\\process\\Process01.png"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\process\\Process02.png",
+      "PackagePath": "staticwebassets\\images\\process\\Process02.png"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\process\\Process03.png",
+      "PackagePath": "staticwebassets\\images\\process\\Process03.png"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\services\\kam-idris-U39FPHKfDu0-unsplash.jpg",
+      "PackagePath": "staticwebassets\\images\\services\\kam-idris-U39FPHKfDu0-unsplash.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\services\\s1.jpg",
+      "PackagePath": "staticwebassets\\images\\services\\s1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\services\\s2.jpg",
+      "PackagePath": "staticwebassets\\images\\services\\s2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\services\\s3.jpg",
+      "PackagePath": "staticwebassets\\images\\services\\s3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\slider\\img1.jpg",
+      "PackagePath": "staticwebassets\\images\\slider\\img1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\slider\\img2.jpg",
+      "PackagePath": "staticwebassets\\images\\slider\\img2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\slider\\img3.jpg",
+      "PackagePath": "staticwebassets\\images\\slider\\img3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\slider\\img4.jpg",
+      "PackagePath": "staticwebassets\\images\\slider\\img4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\slider\\img5.jpg",
+      "PackagePath": "staticwebassets\\images\\slider\\img5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\slider\\img6.jpg",
+      "PackagePath": "staticwebassets\\images\\slider\\img6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\slider\\img7.jpg",
+      "PackagePath": "staticwebassets\\images\\slider\\img7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\images\\testimonial\\testimonial-featured.png",
+      "PackagePath": "staticwebassets\\images\\testimonial\\testimonial-featured.png"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\about-bg.jpg",
+      "PackagePath": "staticwebassets\\lib\\about-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\about.css",
+      "PackagePath": "staticwebassets\\scss\\about.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\about.css.map",
+      "PackagePath": "staticwebassets\\scss\\about.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\about.scss",
+      "PackagePath": "staticwebassets\\scss\\about.scss"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\contact.css",
+      "PackagePath": "staticwebassets\\scss\\contact.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\contact.css.map",
+      "PackagePath": "staticwebassets\\scss\\contact.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\contact.scss",
+      "PackagePath": "staticwebassets\\scss\\contact.scss"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\gallery.css",
+      "PackagePath": "staticwebassets\\scss\\gallery.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\gallery.css.map",
+      "PackagePath": "staticwebassets\\scss\\gallery.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\gallery.scss",
+      "PackagePath": "staticwebassets\\scss\\gallery.scss"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\login&signup.css",
+      "PackagePath": "staticwebassets\\scss\\login&signup.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\loginandsignup.css",
+      "PackagePath": "staticwebassets\\scss\\loginandsignup.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\loginandsignup.css.map",
+      "PackagePath": "staticwebassets\\scss\\loginandsignup.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\loginandsignup.scss",
+      "PackagePath": "staticwebassets\\scss\\loginandsignup.scss"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\service.css",
+      "PackagePath": "staticwebassets\\scss\\service.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\service.css.map",
+      "PackagePath": "staticwebassets\\scss\\service.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\service.scss",
+      "PackagePath": "staticwebassets\\scss\\service.scss"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\style.css",
+      "PackagePath": "staticwebassets\\scss\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\style.css.map",
+      "PackagePath": "staticwebassets\\scss\\style.css.map"
+    },
+    {
+      "Id": "C:\\Users\\roshn\\OneDrive\\Desktop\\Internship(Toshal Infotech)\\RenoMate\\RenoMate\\wwwroot\\scss\\style.scss",
+      "PackagePath": "staticwebassets\\scss\\style.scss"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.RenoMate.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.RenoMate.props",
+      "PackagePath": "build\\RenoMate.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.RenoMate.props",
+      "PackagePath": "buildMultiTargeting\\RenoMate.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.RenoMate.props",
+      "PackagePath": "buildTransitive\\RenoMate.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
